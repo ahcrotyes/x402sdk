@@ -1,0 +1,12 @@
+{
+    "name": "e2e-consumer-test",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Isolated consumer to verify x402sdk distribution",
+    "scripts": {
+        "test": "node test-cjs.js && node test-esm.mjs && tsc --noEmit test-types.ts"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0"
+    }
+}

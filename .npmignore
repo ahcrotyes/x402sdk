@@ -1,0 +1,11 @@
+# Ignore source and tests
+src/
+examples/
+test/
+test-e2e.js
+
+# Ignore config files that aren't needed in production
+tsup.config.ts
+tsconfig.json
+vitest.config.ts
+.env
